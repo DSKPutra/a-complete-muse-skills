@@ -1,6 +1,6 @@
-# MuseSkill.id
+# A Complete Muse Skills that your Muse need to have
 
-Website katalog statis ada di `index.html` (siap Vercel & GitHub Pages, tanpa build step), membaca `catalog.json`.
+**A Complete Muse Skills** — Website katalog statis ada di `index.html` (siap Vercel & GitHub Pages, tanpa build step), membaca `catalog.json`.
 
 Kumpulan **3.430 skill Muse** yang terpasang di Muse milik DSKPutra, disusun per kategori supaya mudah dicari dan diambil satu per satu.
 
